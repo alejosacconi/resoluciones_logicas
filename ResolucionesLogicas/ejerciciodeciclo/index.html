@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo de Funciones en JS</title>
+</head>
+<body>
+
+    <h1>Ejemplo de Llamada a Funciones </h1>
+    
+    <p id="resultado_saludo">Esperando saludo...</p>
+    <hr>
+    <h2>Resultado de Puntación</h2>
+    <p id="resultado_puntuacion">El cálculo aparecerá aquí.</p>
+
+    <script src="index.js"></script>
+    <script>
+        // 1. LLAMADA a la función calcularPuntuacion(Devuelve un valor)
+        // Se le envía los ARGUMENTOS: 15 y 4
+        let total = calcularPuntuacion(15, 4);
+
+        //Se usa el valor devuelto (4 * 15 = 60)
+        document.getElementById("resultado_puntuacion").textContent = "Tu puntación final es: " + total + " puntos.";
+
+        // 2. LLAMADA a la función mostrarSaludo(Realiza una acción)
+        //ejecución de la función directamente para modificar el contenido del HTML
+        mostrarSaludo("Sofía");
+
+
+    </script>
+</body>
+</html>

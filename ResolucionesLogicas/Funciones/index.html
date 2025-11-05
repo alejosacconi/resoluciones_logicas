@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Pedidos Modular</title>
+</head>
+<body>
+    <h1> pedido de productos(4 Ítems Fijos)</h1>
+    <p>Ingresa la cantidad deseada para cada producto. El precio basse está fijo en la lógica</p>
+    
+    <form id="formulario-pedido">
+        <table>
+            <thead>
+                <tr>
+                    <th>Producto</th>
+                    <th>Precio Unitario Fijo</th>
+                    <th>Cantidad a Pedir</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Café Premium</td>
+                    <td>$ 8.50</td>
+                    <td><input type="number" id="cantidad-C01" value="0" min="0"></td>
+                </tr>
+                    <td>Té Verde (ID: T029)</td>
+                    <td>$ 5.00</td>
+                    <td><input type="number" id="cantidad-M04" value="0" min="0"></td>
+                </tr>
+                <tr>
+                    <td>Miel Pura (ID: M04)</td>
+                    <td>$ 9.20</td>
+                    <td><input type="number" id="cantidad-M04" value="0" min="0"></td>
+                </tr>
+            </tbody>
+        <table>
+        <button type="button" onclick="procesarPedido()">
+            Calcular Total y Procesar
+         <button>   
+    <form>
+
+    <hr>
+    <h2>Resumen del Pedido</h2>
+    <p id="resumen-Final">Inicie el cálculo del pedido...</p>
+    <script src="logicas_pedidos.js"></script>
+
+</body>
+</html>
